@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一個 GitHub 網站</title>
+    <style>
+        :root {
+            --bg-color: #f6f8fa;
+            --card-bg: #ffffff;
+            --text-main: #1f2328;
+            --text-muted: #656d76;
+            --accent: #0969da;
+            --border: #d0d7de;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK", "Microsoft JhengHei", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            background: var(--card-bg);
+            max-width: 680px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+        .avatar {
+            width: 80px;
+            height: 80px;
+            background-color: var(--accent);
+            color: white;
+            font-size: 36px;
+            font-weight: bold;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+        }
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+        section {
+            margin-bottom: 28px;
+        }
+        h2 {
+            font-size: 1.2rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 8px;
+            margin-bottom: 16px;
+        }
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+        }
+        .project-card {
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 16px;
+            transition: border-color 0.2s;
+        }
+        .project-card:hover {
+            border-color: var(--accent);
+        }
+        .project-card h3 {
+            font-size: 1rem;
+            color: var(--accent);
+            margin-bottom: 6px;
+        }
+        .project-card p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+        .btn:hover {
+            opacity: 0.9;
+        }
+        footer {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <!-- 可將 W 改為你的英文名字首字母 -->
+            <div class="avatar">W</div>
+            <h1>你好，歡迎來到我的主頁！</h1>
+            <p class="subtitle">探索程式設計・教學資源・個人作品集</p>
+        </header>
+
+        <section>
+            <h2>關於我</h2>
+            <p>這是我使用 GitHub 建立的第一個網頁專案。這個空間用來記錄我的學習筆記、分享實用的數碼工具與小作品。</p>
+        </section>
+
+        <section>
+            <h2>精選專案</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>第一個網頁專案</h3>
+                    <p>使用 HTML5 與 CSS3 製作的個人簡介頁面，支援手機與桌面顯示。</p>
+                </div>
+                <div class="project-card">
+                    <h3>未來開發項目</h3>
+                    <p>即將加入更多互動小工具與程式練習作品。</p>
+                </div>
+            </div>
+        </section>
+
+        <div style="text-align: center;">
+            <!-- 將下方網址換成你的 GitHub 個人主頁連結 -->
+            <a href="https://github.com/" target="_blank" class="btn">瀏覽我的 GitHub</a>
+        </div>
+
+        <footer>
+            &copy; 2026 Hosted on GitHub Pages
+        </footer>
+    </div>
+
+</body>
+</html>
